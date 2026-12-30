@@ -1,0 +1,4 @@
+# Released SDK bundle witness-client-v0.2.19. The other packages come with the validators' sandbox image.
+404-renderer-client @ https://github.com/404-Repo/404-gen-subnet/releases/download/witness-client-v0.2.19/404_renderer_client-0.1.5-py3-none-any.whl
+404-witness-client @ https://github.com/404-Repo/404-gen-subnet/releases/download/witness-client-v0.2.19/404_witness_client-0.2.19-py3-none-manylinux_2_34_x86_64.whl
+404-miner-runtime @ https://github.com/404-Repo/404-gen-subnet/releases/download/witness-client-v0.2.19/404_miner_runtime-0.1.6-py3-none-any.whl

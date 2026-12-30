@@ -1,0 +1,173 @@
+{
+ "reading": {
+  "model": "gpt-6.2-sol",
+  "effort": "low",
+  "output": 3000
+ },
+ "draft": {
+  "model": "gpt-6.3-astra",
+  "effort": "high",
+  "output": 30000,
+  "least": 20000
+ },
+ "fallback_draft": {
+  "model": "gpt-6.2-sol",
+  "effort": "medium",
+  "output": 30000
+ },
+ "repair": {
+  "model": "gpt-6.2-sol",
+  "effort": "medium",
+  "output": 16000,
+  "tries": 2
+ },
+ "edits": [
+  {
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "output": 22000,
+   "least": 6000
+  },
+  {
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "output": 22000,
+   "least": 6000
+  }
+ ],
+ "rounds": [
+  [
+   {
+    "model": "gpt-6.1-terra",
+    "effort": "xhigh",
+    "output": 5000,
+    "least": 2000,
+    "changes": 3
+   },
+   {
+    "model": "gpt-6.2-sol",
+    "effort": "medium",
+    "output": 8000,
+    "least": 4000,
+    "changes": 3
+   },
+   {
+    "model": "gpt-6.3-astra",
+    "effort": "medium",
+    "output": 12000,
+    "least": 5000,
+    "changes": 6
+   }
+  ]
+ ],
+ "kept": 200000,
+ "kept_at_least": 110000,
+ "kept_for_inspection": 75000,
+ "inspection": {
+  "model": "gpt-6.1-terra",
+  "effort": "high",
+  "output": 12000,
+  "least": 3000
+ },
+ "correction": {
+  "model": "gpt-6.2-sol",
+  "effort": "medium",
+  "output": 12000,
+  "least": 3000,
+  "tries": 2,
+  "margin": 0.5
+ },
+ "cheap_correction": {
+  "model": "gpt-6.1-terra",
+  "effort": "medium",
+  "output": 12000,
+  "least": 3000
+ },
+ "lighter": {
+  "model": "gpt-6.2-sol",
+  "effort": "medium",
+  "output": 12000,
+  "least": 3000,
+  "tries": 2,
+  "margin": 0.04
+ },
+ "fits": [
+  [
+   {
+    "model": "gpt-6-luna",
+    "effort": "xhigh",
+    "output": 20000,
+    "least": 4000,
+    "changes": 4,
+    "fit": "whole"
+   },
+   {
+    "model": "gpt-6-luna",
+    "effort": "xhigh",
+    "output": 20000,
+    "least": 4000,
+    "changes": 4,
+    "fit": "reach"
+   },
+   {
+    "model": "gpt-6-luna",
+    "effort": "xhigh",
+    "output": 20000,
+    "least": 4000,
+    "changes": 4,
+    "fit": "turned"
+   },
+   {
+    "model": "gpt-6-luna",
+    "effort": "xhigh",
+    "output": 20000,
+    "least": 4000,
+    "changes": 4,
+    "fit": "spots"
+   }
+  ],
+  [
+   {
+    "model": "gpt-6-luna",
+    "effort": "xhigh",
+    "output": 20000,
+    "least": 4000,
+    "changes": 4,
+    "fit": "whole"
+   },
+   {
+    "model": "gpt-6-luna",
+    "effort": "xhigh",
+    "output": 20000,
+    "least": 4000,
+    "changes": 4,
+    "fit": "reach"
+   },
+   {
+    "model": "gpt-6-luna",
+    "effort": "xhigh",
+    "output": 20000,
+    "least": 4000,
+    "changes": 4,
+    "fit": "turned"
+   },
+   {
+    "model": "gpt-6-luna",
+    "effort": "xhigh",
+    "output": 20000,
+    "least": 4000,
+    "changes": 4,
+    "fit": "upper"
+   }
+  ]
+ ],
+ "margin": 0.005,
+ "places": 5,
+ "leans": {
+  "steps": [
+   8,
+   4
+  ],
+  "margin": 0.04
+ }
+}
